@@ -1,0 +1,14 @@
+{
+    "require": {
+        "twilio/sdk": "^8.7",
+        "openai-php/client": "^0.15.0",
+        "symfony/http-client": "^7.3",
+        "nyholm/psr7": "^1.8",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
